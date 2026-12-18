@@ -1,0 +1,29 @@
+qid,docno,bm25_rank,thesaurus_rank,rank_gain,primary_theme
+test-environment-aeghhgwpe-pro02a,test-environment-aeghhgwpe-pro02b,1,1,0,Sustainability and Resources
+test-environment-ehwsnwu-pro02a,test-environment-ehwsnwu-pro02b,5,6,-1,Pollution and Waste
+test-environment-ehwsnwu-pro01a,test-environment-ehwsnwu-pro01b,8,8,0,Pollution and Waste
+test-environment-ehwsnwu-con02a,test-environment-ehwsnwu-con02b,9,9,0,Pollution and Waste
+test-environment-ehwsnwu-con03a,test-environment-ehwsnwu-con03b,2,2,0,Energy
+test-environment-chbwtlgcc-pro02a,test-environment-chbwtlgcc-pro02b,1,1,0,Climate Change
+test-environment-chbwtlgcc-pro01a,test-environment-chbwtlgcc-pro01b,9,8,1,Climate Change
+test-environment-chbwtlgcc-pro04a,test-environment-chbwtlgcc-pro04b,27,27,0,Climate Change
+test-environment-chbwtlgcc-con02a,test-environment-chbwtlgcc-con02b,1,1,0,Climate Change
+test-environment-chbwtlgcc-con03a,test-environment-chbwtlgcc-con03b,15,18,-3,Climate Change
+test-environment-opecewiahw-pro01a,test-environment-opecewiahw-pro01b,14,10,4,Energy
+test-environment-opecewiahw-con02a,test-environment-opecewiahw-con02b,5,5,0,Biodiversity
+test-economy-egecegphw-con02a,test-economy-egecegphw-con02b,4,5,-1,Climate Change
+test-economy-egecegphw-con01a,test-economy-egecegphw-con01b,1,1,0,Pollution and Waste
+test-economy-epegiahsc-con03a,test-economy-epegiahsc-con03b,4,4,0,Sustainability and Resources
+test-economy-egppphbcb-con02a,test-economy-egppphbcb-con02b,101,101,0,Sustainability and Resources
+test-economy-bepahbtsnrt-pro04a,test-economy-bepahbtsnrt-pro04b,1,1,0,Pollution and Waste
+test-international-iighbopcc-pro02a,test-international-iighbopcc-pro02b,5,6,-1,Climate Change
+test-international-iighbopcc-pro01a,test-international-iighbopcc-pro01b,2,3,-1,Climate Change
+test-international-iighbopcc-pro03a,test-international-iighbopcc-pro03b,2,2,0,Climate Change
+test-international-iighbopcc-con03a,test-international-iighbopcc-con03b,8,7,1,Climate Change
+test-international-iighbopcc-con01a,test-international-iighbopcc-con01b,23,5,18,Climate Change
+test-international-sepiahbaaw-pro02a,test-international-sepiahbaaw-pro02b,1,1,0,Biodiversity
+test-international-iwiaghbss-pro02a,test-international-iwiaghbss-pro02b,1,1,0,Climate Change
+test-international-iwiaghbss-pro01a,test-international-iwiaghbss-pro01b,1,1,0,Climate Change
+test-international-iwiaghbss-pro04a,test-international-iwiaghbss-pro04b,20,20,0,Climate Change
+test-international-segiahbarr-con03a,test-international-segiahbarr-con03b,1,1,0,Climate Change
+test-science-sghwbdgmo-pro02a,test-science-sghwbdgmo-pro02b,1,1,0,Biodiversity

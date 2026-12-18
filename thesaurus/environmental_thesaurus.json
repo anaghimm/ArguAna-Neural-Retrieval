@@ -1,0 +1,322 @@
+{
+    "climate change": {
+        "domain": "Climate Change",
+        "synonyms": [
+            "global climate change"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "greenhouse gas emissions",
+            "global warming",
+            "climate adaptation",
+            "climate mitigation"
+        ]
+    },
+    "global warming": {
+        "domain": "Climate Change",
+        "synonyms": [
+            "global heating"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "climate change"
+        ]
+    },
+    "greenhouse gas emissions": {
+        "domain": "Climate Change",
+        "synonyms": [
+            "GHG emissions"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "climate change",
+            "carbon footprint",
+            "fossil fuels"
+        ]
+    },
+    "carbon footprint": {
+        "domain": "Climate Change",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "greenhouse gas emissions"
+        ]
+    },
+    "climate adaptation": {
+        "domain": "Climate Change",
+        "synonyms": [
+            "climate change adaptation"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "climate change"
+        ]
+    },
+    "climate mitigation": {
+        "domain": "Climate Change",
+        "synonyms": [
+            "climate change mitigation"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "climate change",
+            "renewable energy",
+            "energy efficiency"
+        ]
+    },
+    "renewable energy": {
+        "domain": "Energy",
+        "synonyms": [
+            "renewable power"
+        ],
+        "broader": [],
+        "narrower": [
+            "solar energy",
+            "wind energy"
+        ],
+        "related": [
+            "climate mitigation"
+        ]
+    },
+    "solar energy": {
+        "domain": "Energy",
+        "synonyms": [
+            "solar power"
+        ],
+        "broader": [
+            "renewable energy"
+        ],
+        "narrower": [],
+        "related": []
+    },
+    "wind energy": {
+        "domain": "Energy",
+        "synonyms": [
+            "wind power"
+        ],
+        "broader": [
+            "renewable energy"
+        ],
+        "narrower": [],
+        "related": []
+    },
+    "nuclear energy": {
+        "domain": "Energy",
+        "synonyms": [
+            "nuclear power"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": []
+    },
+    "fossil fuels": {
+        "domain": "Energy",
+        "synonyms": [
+            "fossil fuel"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "greenhouse gas emissions"
+        ]
+    },
+    "energy efficiency": {
+        "domain": "Energy",
+        "synonyms": [
+            "efficient energy use"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "climate mitigation"
+        ]
+    },
+    "biodiversity": {
+        "domain": "Biodiversity",
+        "synonyms": [
+            "biological diversity"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "habitat loss",
+            "ecosystem degradation"
+        ]
+    },
+    "deforestation": {
+        "domain": "Biodiversity",
+        "synonyms": [
+            "forest clearance"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "habitat loss"
+        ]
+    },
+    "habitat loss": {
+        "domain": "Biodiversity",
+        "synonyms": [
+            "loss of habitat"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "deforestation",
+            "biodiversity"
+        ]
+    },
+    "species conservation": {
+        "domain": "Biodiversity",
+        "synonyms": [
+            "species protection"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "endangered species"
+        ]
+    },
+    "ecosystem degradation": {
+        "domain": "Biodiversity",
+        "synonyms": [
+            "ecosystem deterioration"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "biodiversity"
+        ]
+    },
+    "endangered species": {
+        "domain": "Biodiversity",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "species conservation"
+        ]
+    },
+    "air pollution": {
+        "domain": "Pollution and Waste",
+        "synonyms": [
+            "atmospheric pollution"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": []
+    },
+    "water pollution": {
+        "domain": "Pollution and Waste",
+        "synonyms": [
+            "water contamination"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "plastic pollution"
+        ]
+    },
+    "plastic pollution": {
+        "domain": "Pollution and Waste",
+        "synonyms": [
+            "plastic contamination"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "water pollution"
+        ]
+    },
+    "waste management": {
+        "domain": "Pollution and Waste",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [
+            "recycling"
+        ],
+        "related": [
+            "sustainable consumption"
+        ]
+    },
+    "recycling": {
+        "domain": "Pollution and Waste",
+        "synonyms": [],
+        "broader": [
+            "waste management"
+        ],
+        "narrower": [],
+        "related": []
+    },
+    "radioactive waste": {
+        "domain": "Pollution and Waste",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": []
+    },
+    "sustainable development": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": []
+    },
+    "resource conservation": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "circular economy"
+        ]
+    },
+    "circular economy": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [
+            "circular economic model"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "resource conservation"
+        ]
+    },
+    "sustainable agriculture": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [
+            "sustainable farming"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "water scarcity"
+        ]
+    },
+    "water scarcity": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [
+            "water shortage"
+        ],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "sustainable agriculture"
+        ]
+    },
+    "sustainable consumption": {
+        "domain": "Sustainability and Resources",
+        "synonyms": [],
+        "broader": [],
+        "narrower": [],
+        "related": [
+            "waste management"
+        ]
+    }
+}
