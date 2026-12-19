@@ -1,0 +1,2 @@
+epoch,train_loss,train_pairs,batch_size
+1,0.05186436058261279,512,8
